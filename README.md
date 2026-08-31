@@ -1,7 +1,7 @@
 # This is the PSW for Swerve and Vision
 
 ## Instructions
-You'll work in homework.java for the homework. The Debugging Practice we did in slides but feel free to take a look.
+You'll work in review.java for the review. The Debugging Practice we did in slides but feel free to take a look.
 
 ## What is this?
 This is a Github repository with a premade subsystem so students can directly review code before build season
